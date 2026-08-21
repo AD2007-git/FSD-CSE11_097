@@ -1,24 +1,5 @@
-// import fs from "node:fs/promises";
-// const filePath=userData.txt;
-// async function createFile(content) {
-//     try
-//     {
-//     await fs.writeFile(filePath, content,utf8);
-//     console.log("File created successfully");
-//     }
-//     catch (err) {
-//         console.error("Error creating file:", err);
-//     }
-// }
-// async function readFile() {
-//     try {
-//         const content = await fs.readFile(filePath, utf8);
-//         console.log("File content:", content);
-//     } catch (err) {
-//         console.error("Error reading file:", err);
-//     }
-// }
-import fs from "node:fs";
+
+import {fs} from "node:fs";
 
 const filepath = "userdata.txt";
 
