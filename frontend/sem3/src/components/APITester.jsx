@@ -92,7 +92,6 @@
 // </html> -->
 import { useState } from "react";
 import "./ApiTester.css";
-
 function ApiTester() {
   const [method, setMethod] = useState("GET");
   const [url, setUrl] = useState("");
@@ -107,6 +106,13 @@ function ApiTester() {
       return;
     }
 
+try {
+  new URL(url);
+} catch {
+  setStatus("Error");
+  setResponse("Please enter a valid URL.");
+  return;
+}
     setLoading(true);
     setResponse("");
     setStatus("--");
