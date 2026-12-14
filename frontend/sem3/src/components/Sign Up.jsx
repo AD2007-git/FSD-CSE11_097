@@ -17,7 +17,7 @@ function SignUp() {
 
     alert("Sign Up Successful!");
   };
-
+  
   return (
     <div className="signup-page">
       <div className="signup-box">

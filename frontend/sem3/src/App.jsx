@@ -9,6 +9,6 @@ import SignUp from "./components/Sign Up.jsx";
 
 function App() {
   return <SignUp/>;
-} 
+} u 
 
 export default App;

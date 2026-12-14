@@ -1,8 +1,5 @@
-
 import {fs} from "node:fs";
-
 const filepath = "userdata.txt";
-
 async function createfile(content) {
     try {
         await fs.promises.writeFile(filepath, content);

@@ -1,2 +1,4 @@
 node_modules/
 Fsd-workshop_cse11_101/
+node_modules/
+.env
