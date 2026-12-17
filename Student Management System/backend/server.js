@@ -1,6 +1,10 @@
 import express from "express";
 const port=3000;
+import cors from "cors";
+
 const app = express();
+
+app.use(cors());
 app.use(express.json());
 let students = [
     { id: 1, name: "Aditya", age: 18, course: "CSE", marks: 94 },
